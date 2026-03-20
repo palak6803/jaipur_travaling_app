@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pink_primary">#E2738E</color>
+    <color name="pink_light">#FADADD</color>
+    <color name="cream_bg">#FFF8F5</color>
+    <color name="deep_rose">#8B1A3A</color>
+    <color name="gold_accent">#C9A84C</color>
+    <color name="cream_background">#FFF8F5</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_dark">#2D2D2D</color>
+    <color name="text_muted">#666666</color>
+    <color name="ic_launcher_background">#8B1A3A</color>
+</resources>

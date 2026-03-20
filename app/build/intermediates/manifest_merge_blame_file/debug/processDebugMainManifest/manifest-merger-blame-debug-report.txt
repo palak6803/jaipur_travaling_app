@@ -1,0 +1,236 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.jaipur.tourism"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:4:5-67
+11-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:5:5-79
+12-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:6:5-81
+13-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:6:22-78
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:7:5-79
+14-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:7:22-76
+15    <uses-permission
+15-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:8:5-9:38
+16        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+16-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:8:22-78
+17        android:maxSdkVersion="28" />
+17-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:9:9-35
+18    <uses-permission android:name="android.permission.CALL_PHONE" />
+18-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:10:5-69
+18-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:10:22-66
+19    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+19-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:11:5-72
+19-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:11:22-69
+20    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+20-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:12:5-74
+20-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:12:22-71
+21
+22    <permission
+22-->[androidx.core:core:1.13.1] C:\Users\aadis\.gradle\caches\8.9\transforms\527a0ffdb169d8f9172f43632199669e\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+23        android:name="com.jaipur.tourism.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.13.1] C:\Users\aadis\.gradle\caches\8.9\transforms\527a0ffdb169d8f9172f43632199669e\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.13.1] C:\Users\aadis\.gradle\caches\8.9\transforms\527a0ffdb169d8f9172f43632199669e\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.jaipur.tourism.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.13.1] C:\Users\aadis\.gradle\caches\8.9\transforms\527a0ffdb169d8f9172f43632199669e\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.13.1] C:\Users\aadis\.gradle\caches\8.9\transforms\527a0ffdb169d8f9172f43632199669e\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+27
+28    <supports-screens
+28-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:9:5-12:40
+29        android:anyDensity="true"
+29-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:10:9-34
+30        android:largeScreens="true"
+30-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:11:9-36
+31        android:normalScreens="true" />
+31-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:12:9-37
+32
+33    <uses-feature
+33-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:14:5-16:36
+34        android:name="android.hardware.location.network"
+34-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:15:9-57
+35        android:required="false" />
+35-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:16:9-33
+36    <uses-feature
+36-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:17:5-19:36
+37        android:name="android.hardware.location.gps"
+37-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:18:9-53
+38        android:required="false" />
+38-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:19:9-33
+39    <uses-feature
+39-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:20:5-22:36
+40        android:name="android.hardware.telephony"
+40-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:21:9-50
+41        android:required="false" />
+41-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:22:9-33
+42    <uses-feature
+42-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:23:5-25:36
+43        android:name="android.hardware.wifi"
+43-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:24:9-45
+44        android:required="false" />
+44-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\aadis\.gradle\caches\8.9\transforms\7f0b233299c5ad9de4d9eb191a54b33a\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:25:9-33
+45
+46    <application
+46-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:14:5-43:19
+47        android:name="com.jaipur.tourism.JaipurApp"
+47-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:15:9-34
+48        android:allowBackup="true"
+48-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:16:9-35
+49        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+49-->[androidx.core:core:1.13.1] C:\Users\aadis\.gradle\caches\8.9\transforms\527a0ffdb169d8f9172f43632199669e\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+50        android:debuggable="true"
+51        android:extractNativeLibs="false"
+52        android:icon="@mipmap/ic_launcher"
+52-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:17:9-43
+53        android:label="@string/app_name"
+53-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:18:9-41
+54        android:networkSecurityConfig="@xml/network_security_config"
+54-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:22:9-69
+55        android:roundIcon="@mipmap/ic_launcher_round"
+55-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:19:9-54
+56        android:supportsRtl="true"
+56-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:20:9-35
+57        android:testOnly="true"
+58        android:theme="@style/Theme.JaipurTourism"
+58-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:21:9-51
+59        android:usesCleartextTraffic="false" >
+59-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:23:9-45
+60        <activity
+60-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:25:9-42:20
+61            android:name="com.jaipur.tourism.presentation.main.MainActivity"
+61-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:26:13-59
+62            android:exported="true"
+62-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:27:13-36
+63            android:theme="@style/Theme.JaipurTourism"
+63-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:28:13-55
+64            android:windowSoftInputMode="adjustResize" >
+64-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:29:13-55
+65            <intent-filter>
+65-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:30:13-33:29
+66                <action android:name="android.intent.action.MAIN" />
+66-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:31:17-69
+66-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:31:25-66
+67
+68                <category android:name="android.intent.category.LAUNCHER" />
+68-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:32:17-77
+68-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:32:27-74
+69            </intent-filter>
+70
+71            <!-- Deep link support: jaipur://destination/{id} -->
+72            <intent-filter android:autoVerify="true" >
+72-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:36:13-41:29
+72-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:36:28-53
+73                <action android:name="android.intent.action.VIEW" />
+73-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:37:17-69
+73-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:37:25-66
+74
+75                <category android:name="android.intent.category.DEFAULT" />
+75-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:38:17-76
+75-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:38:27-73
+76                <category android:name="android.intent.category.BROWSABLE" />
+76-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:39:17-78
+76-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:39:27-75
+77
+78                <data
+78-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:40:17-76
+79                    android:host="destination"
+79-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:40:47-73
+80                    android:scheme="jaipur" />
+80-->D:\sidefy\jaipur_android\app\src\main\AndroidManifest.xml:40:23-46
+81            </intent-filter>
+82        </activity>
+83        <activity
+83-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\aadis\.gradle\caches\8.9\transforms\b8d8e9e07391f753e4d0481d7963be8d\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+84            android:name="androidx.compose.ui.tooling.PreviewActivity"
+84-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\aadis\.gradle\caches\8.9\transforms\b8d8e9e07391f753e4d0481d7963be8d\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+85            android:exported="true" />
+85-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\aadis\.gradle\caches\8.9\transforms\b8d8e9e07391f753e4d0481d7963be8d\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+86
+87        <provider
+87-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\aadis\.gradle\caches\8.9\transforms\c6108173cfdb67ebce3d48a131c188a8\transformed\lifecycle-process-2.8.2\AndroidManifest.xml:24:9-32:20
+88            android:name="androidx.startup.InitializationProvider"
+88-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\aadis\.gradle\caches\8.9\transforms\c6108173cfdb67ebce3d48a131c188a8\transformed\lifecycle-process-2.8.2\AndroidManifest.xml:25:13-67
+89            android:authorities="com.jaipur.tourism.androidx-startup"
+89-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\aadis\.gradle\caches\8.9\transforms\c6108173cfdb67ebce3d48a131c188a8\transformed\lifecycle-process-2.8.2\AndroidManifest.xml:26:13-68
+90            android:exported="false" >
+90-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\aadis\.gradle\caches\8.9\transforms\c6108173cfdb67ebce3d48a131c188a8\transformed\lifecycle-process-2.8.2\AndroidManifest.xml:27:13-37
+91            <meta-data
+91-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\aadis\.gradle\caches\8.9\transforms\c6108173cfdb67ebce3d48a131c188a8\transformed\lifecycle-process-2.8.2\AndroidManifest.xml:29:13-31:52
+92                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+92-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\aadis\.gradle\caches\8.9\transforms\c6108173cfdb67ebce3d48a131c188a8\transformed\lifecycle-process-2.8.2\AndroidManifest.xml:30:17-78
+93                android:value="androidx.startup" />
+93-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\aadis\.gradle\caches\8.9\transforms\c6108173cfdb67ebce3d48a131c188a8\transformed\lifecycle-process-2.8.2\AndroidManifest.xml:31:17-49
+94            <meta-data
+94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\aadis\.gradle\caches\8.9\transforms\7c56fa41ab221728a1dddbf8a3c060bc\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+95                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+95-->[androidx.emoji2:emoji2:1.3.0] C:\Users\aadis\.gradle\caches\8.9\transforms\7c56fa41ab221728a1dddbf8a3c060bc\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+96                android:value="androidx.startup" />
+96-->[androidx.emoji2:emoji2:1.3.0] C:\Users\aadis\.gradle\caches\8.9\transforms\7c56fa41ab221728a1dddbf8a3c060bc\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+97            <meta-data
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+99                android:value="androidx.startup" />
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+100        </provider>
+101
+102        <service
+102-->[androidx.room:room-runtime:2.6.1] C:\Users\aadis\.gradle\caches\8.9\transforms\712b772d244f340b18cd897da7560299\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+103            android:name="androidx.room.MultiInstanceInvalidationService"
+103-->[androidx.room:room-runtime:2.6.1] C:\Users\aadis\.gradle\caches\8.9\transforms\712b772d244f340b18cd897da7560299\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+104            android:directBootAware="true"
+104-->[androidx.room:room-runtime:2.6.1] C:\Users\aadis\.gradle\caches\8.9\transforms\712b772d244f340b18cd897da7560299\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+105            android:exported="false" />
+105-->[androidx.room:room-runtime:2.6.1] C:\Users\aadis\.gradle\caches\8.9\transforms\712b772d244f340b18cd897da7560299\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+106
+107        <receiver
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+108            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+109            android:directBootAware="false"
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+110            android:enabled="true"
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+111            android:exported="true"
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+112            android:permission="android.permission.DUMP" >
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+114                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+115            </intent-filter>
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+117                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+120                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+123                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aadis\.gradle\caches\8.9\transforms\cf535504e232363695f06d4a7798a298\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+124            </intent-filter>
+125        </receiver>
+126    </application>
+127
+128</manifest>

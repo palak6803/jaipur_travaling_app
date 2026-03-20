@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jaipur Tourism</string>
+    <string name="tagline">The Pink City — Your Digital Travel Partner</string>
+    <string name="welcome">Padharo Mhare Des</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="google_signin">Continue with Google</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="have_account">Already have an account?</string>
+
+    <!-- Navigation -->
+    <string name="nav_explore">Explore</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_hotels">Hotels</string>
+    <string name="nav_packages">Packages</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Destinations -->
+    <string name="featured_destinations">Featured Destinations</string>
+    <string name="all_destinations">All Destinations</string>
+    <string name="entry_fee">Entry Fee</string>
+    <string name="opening_hours">Opening Hours</string>
+    <string name="free_entry">Free Entry</string>
+    <string name="offline_cached">You are viewing cached data</string>
+
+    <!-- Hotels -->
+    <string name="book_now">Book Now</string>
+    <string name="check_in">Check-in</string>
+    <string name="check_out">Check-out</string>
+    <string name="guests">Guests</string>
+    <string name="per_night">per night</string>
+    <string name="booking_confirmed">Booking Confirmed!</string>
+
+    <!-- Emergency -->
+    <string name="sos">SOS</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="police">Police</string>
+    <string name="ambulance">Ambulance</string>
+    <string name="tourist_helpline">Tourist Helpline</string>
+</resources>

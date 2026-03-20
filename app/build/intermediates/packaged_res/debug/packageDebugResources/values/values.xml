@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream_background">#FFF8F5</color>
+    <color name="cream_bg">#FFF8F5</color>
+    <color name="deep_rose">#8B1A3A</color>
+    <color name="gold_accent">#C9A84C</color>
+    <color name="ic_launcher_background">#8B1A3A</color>
+    <color name="pink_light">#FADADD</color>
+    <color name="pink_primary">#E2738E</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_dark">#2D2D2D</color>
+    <color name="text_muted">#666666</color>
+    <string name="all_destinations">All Destinations</string>
+    <string name="ambulance">Ambulance</string>
+    <string name="app_name">Jaipur Tourism</string>
+    <string name="book_now">Book Now</string>
+    <string name="booking_confirmed">Booking Confirmed!</string>
+    <string name="check_in">Check-in</string>
+    <string name="check_out">Check-out</string>
+    <string name="email">Email</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="entry_fee">Entry Fee</string>
+    <string name="featured_destinations">Featured Destinations</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="free_entry">Free Entry</string>
+    <string name="google_signin">Continue with Google</string>
+    <string name="guests">Guests</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="login">Login</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_hotels">Hotels</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_packages">Packages</string>
+    <string name="nav_profile">Profile</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="offline_cached">You are viewing cached data</string>
+    <string name="opening_hours">Opening Hours</string>
+    <string name="password">Password</string>
+    <string name="per_night">per night</string>
+    <string name="police">Police</string>
+    <string name="register">Register</string>
+    <string name="sos">SOS</string>
+    <string name="tagline">The Pink City — Your Digital Travel Partner</string>
+    <string name="tourist_helpline">Tourist Helpline</string>
+    <string name="welcome">Padharo Mhare Des</string>
+    <style name="Theme.JaipurTourism" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/pink_primary</item>
+    </style>
+</resources>
